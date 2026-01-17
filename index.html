@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{margin: 0; padding: 0;}
+        body{
+            background-color: #2d3436;
+        }
+        .heading{
+            color: white;
+            font-family: sans-serif;
+        }
+        .dot{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 548px;
+        }
+        .dot ul{display: flex; border-bottom: 10px solid rgb(255, 255, 255);}
+        .dot ul li{ width: 50px; height: 50px;
+        background-color: black;
+        list-style: none;
+        margin: 0 10px;
+        border-radius: 50%;
+        animation: bouncy 1s linear infinite;
+    }
+    @keyframes bouncy{
+        0%{transform: translateY(0); }
+        50%{ transform: translateY(-150px);}
+        100%{transform: translateY(0);}
+    }
+    ul li:nth-child(1){
+        animation-delay: 0.2s;
+        background-color: crimson;
+    }
+    ul li:nth-child(2){
+        animation-delay: 0.6s;
+        background-color: rgb(9, 6, 241);
+    }
+    ul li:nth-child(3){
+        animation-delay: 0.4s;
+        background-color: rgb(13, 104, 25);
+    }
+    ul li:nth-child(4){
+        animation-delay: 0.8s;
+        background-color: rgb(255, 230, 2);
+    }
+    ul li:nth-child(5){
+        animation-delay: 0.5s;
+        background-color: rgb(15, 167, 228);
+    }
+        
+    </style>
+</head>
+
+<body>
+    <div class="upper">
+    <div>
+        <h1 class="heading">Bouncing Balls</h1>
+        <h3 class="heading">made by Naveera Naeem</h3>
+    </div>
+    <div class="dot">
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+</div>
+</body>
+</html>
